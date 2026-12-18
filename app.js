@@ -61,7 +61,6 @@ const products = [
     img: 'assets/catalog/trelovix-hero.jpg',
     codester: 'https://www.codester.com/items/76112/trelovix-500-levels-block-puzzle-kotlin?ref=Gr8Man',
     video: 'https://www.youtube.com/watch?v=_OlZw89RxwE',
-    play: 'https://play.google.com/store/apps/details?id=com.vornalix.zelvarok.trelovix',
     codPrice: 14
   },
   {
@@ -76,7 +75,6 @@ const products = [
     img: 'assets/catalog/zelquavex-hero.jpg',
     codester: 'https://www.codester.com/items/76106/zelquavex-1-200-circuit-puzzles-android?ref=Gr8Man',
     video: 'https://www.youtube.com/watch?v=49QDPeaT32k',
-    play: 'https://play.google.com/store/apps/details?id=com.vorqali.nexumir.zelquavex',
     codPrice: 14
   },
   {
@@ -137,7 +135,6 @@ const products = [
     img: 'assets/catalog/pillarglide-hero.jpg',
     codester: 'https://www.codester.com/items/75998/pillarglide-tactical-slide-game-kotlin?ref=Gr8Man',
     video: 'https://www.youtube.com/watch?v=5tzqqfIUVZI',
-    play: 'https://play.google.com/store/apps/details?id=com.brimavel.noruvik.pillarglide',
     codPrice: 14
   },
   {
@@ -161,7 +158,7 @@ const catalogFilters = [
   { id: 'all', en: 'All kits (10)', ar: 'كل الحزم (10)' },
   { id: 'kotlin', en: 'Kotlin & Compose (8)', ar: 'Kotlin وCompose (8)' },
   { id: 'godot', en: 'Godot 3D (2)', ar: 'Godot ثلاثي الأبعاد (2)' },
-  { id: 'play', en: 'Live Play Demo (8)', ar: 'تجربة Play حية (8)' }
+  { id: 'play', en: 'Live Play Demo (5)', ar: 'تجربة Play حية (5)' }
 ];
 
 const playStoreApps = [
@@ -184,7 +181,7 @@ const playStoreApps = [
     slug: 'habitloom',
     group: 'app',
     featuredOnGamesPage: false,
-    name: 'Habit Loom: Daily Streaks',
+    name: 'Habit Tracker - Habit Loom',
     ar: 'Habit Loom: عادات يومية',
     catEn: 'Productivity',
     catAr: 'الإنتاجية',
@@ -194,21 +191,6 @@ const playStoreApps = [
     priceAr: 'مجاني · بلا إعلانات',
     icon: 'assets/play/habitloom.png',
     pkg: 'com.fennoru.habitloom'
-  },
-  {
-    slug: 'loomicost',
-    group: 'app',
-    featuredOnGamesPage: false,
-    name: 'LoomiCost: Daily Expense Log',
-    ar: 'LoomiCost: سجل المصاريف اليومية',
-    catEn: 'Productivity',
-    catAr: 'الإنتاجية',
-    desc: 'Minimal offline expense tracker. Private, ad-free, and easy to use.',
-    descAr: 'تطبيق بسيط لتتبع النفقات دون اتصال بالإنترنت. يتميز بالخصوصية والخلو من الإعلانات وسهولة الاستخدام.',
-    priceEn: 'Free · No Ads',
-    priceAr: 'مجاني · بلا إعلانات',
-    icon: 'assets/play/loomicost.png',
-    pkg: 'com.velluno.loomicost'
   },
   {
     slug: 'qrcode',
@@ -244,7 +226,7 @@ const playStoreApps = [
     slug: 'chess',
     group: 'game',
     featuredOnGamesPage: true,
-    name: 'Chess With Sara: Learn & Play',
+    name: 'Sara Chess Coach: Learn & Play',
     ar: 'شطرنج مع سارة: تعلّم والعب',
     catEn: 'Board · Chess AI',
     catAr: 'شطرنج · ذكاء اصطناعي',
@@ -259,7 +241,7 @@ const playStoreApps = [
     slug: 'psycho',
     group: 'game',
     featuredOnGamesPage: true,
-    name: 'Psycho Mechanics: Physics',
+    name: 'Professor Gizmo Physics Puzzle',
     ar: 'آليات مجنونة: ألغاز فيزيائية',
     catEn: 'Simulation · Physics',
     catAr: 'فيزياء · آلات',
@@ -274,7 +256,7 @@ const playStoreApps = [
     slug: 'gamesbox',
     group: 'game',
     featuredOnGamesPage: false,
-    name: 'Games Box: All-in-One Games',
+    name: 'Games Box: Tarneeb & Basra',
     ar: 'Games Box: ألعاب بدون نت',
     catEn: '10 Offline Games',
     catAr: '10 ألعاب بدون نت',
@@ -289,7 +271,7 @@ const playStoreApps = [
     slug: 'tarneeb',
     group: 'game',
     featuredOnGamesPage: false,
-    name: 'Tarneeb With AI',
+    name: 'Tarneeb 41: Offline Card Game',
     ar: 'طرنيب - لعبة الورق الكلاسيكية',
     catEn: 'Card Game',
     catAr: 'لعبة ورق',
@@ -304,11 +286,11 @@ const playStoreApps = [
     slug: 'basra',
     group: 'game',
     featuredOnGamesPage: false,
-    name: 'Basra With AI',
+    name: 'Basra Card Game: Offline AI',
     ar: 'باصره',
     catEn: 'Card Game',
     catAr: 'لعبة ورق',
-    desc: 'Play classic Basra With AI! Smart offline duels, 3D felt tables & luxury decks.',
+    desc: 'Play classic Basra against a smart AI! Smart offline duels, 3D felt tables & luxury decks.',
     descAr: 'العب باصره أوفلاين ضد أذكى ذكاء اصطناعي بأجواء كازينو فاخرة وطاولات 3D مذهلة!',
     priceEn: 'Free',
     priceAr: 'مجاني',
@@ -319,7 +301,7 @@ const playStoreApps = [
     slug: 'sudoku',
     group: 'game',
     featuredOnGamesPage: false,
-    name: 'Sudoku Puzzle',
+    name: 'Sudoku Offline: Number Puzzle',
     ar: 'تحديات سودوكو',
     catEn: 'Number Puzzle',
     catAr: 'ألغاز أرقام',
@@ -334,7 +316,7 @@ const playStoreApps = [
     slug: 'liquidsort',
     group: 'game',
     featuredOnGamesPage: false,
-    name: 'Liquid Sort Puzzle',
+    name: 'Liquid Sort: Water Color Sort',
     ar: 'لغز فرز السوائل الملونة',
     catEn: 'Puzzle',
     catAr: 'ألغاز',
@@ -376,21 +358,6 @@ const playStoreApps = [
     pkg: 'com.dralvoni.senvarek.tessavora'
   },
   {
-    slug: 'pillarglide',
-    group: 'game',
-    featuredOnGamesPage: false,
-    name: 'PillarGlide: Tactical Slide',
-    ar: 'بيلار غلايد: تكتيك الانزلاق',
-    catEn: 'Board · Strategy',
-    catAr: 'لوحية · تكتيك',
-    desc: 'Glide past stone pillars, conquer 60 puzzles, duel smart AI, and build boards.',
-    descAr: 'انزلق بين الأعمدة الحجرية عبر 60 لغزاً، وتحدَّ الذكاء الاصطناعي، وصمّم لوحاتك.',
-    priceEn: 'Free · No Ads',
-    priceAr: 'مجاني · بلا إعلانات',
-    icon: 'assets/play/pillarglide.png',
-    pkg: 'com.brimavel.noruvik.pillarglide'
-  },
-  {
     slug: 'lanternloom',
     group: 'game',
     featuredOnGamesPage: false,
@@ -419,43 +386,13 @@ const playStoreApps = [
     priceAr: 'مجاني · بلا إعلانات',
     icon: 'assets/play/kivorivane.png',
     pkg: 'com.mirveki.savureth.kivorivane'
-  },
-  {
-    slug: 'trelovix',
-    group: 'game',
-    featuredOnGamesPage: false,
-    name: 'Trelovix: Prism Grid',
-    ar: 'تريلوفيكس: شبكة الموشور',
-    catEn: 'Puzzle',
-    catAr: 'ألغاز',
-    desc: '500 prism grid levels, daily puzzle, blitz & classic block strategy.',
-    descAr: '٥٠٠ مرحلة ألغاز، تحدٍ يومي، سباق الزمن والنمط الكلاسيكي دون إنترنت.',
-    priceEn: 'Free · No Ads',
-    priceAr: 'مجاني · بلا إعلانات',
-    icon: 'assets/play/trelovix.png',
-    pkg: 'com.vornalix.zelvarok.trelovix'
-  },
-  {
-    slug: 'zelquavex',
-    group: 'game',
-    featuredOnGamesPage: false,
-    name: 'Zelquavex: Circuit Slide',
-    ar: 'زيلكوافيكس: ألغاز الدوائر',
-    catEn: 'Puzzle',
-    catAr: 'ألغاز',
-    desc: 'Slide the arrow, power the relays, and solve 1,200 offline circuit puzzles.',
-    descAr: 'حرّك السهم ونشّط المرحّلات وحلّ ١٢٠٠ لغز دون اتصال.',
-    priceEn: 'Free · No Ads',
-    priceAr: 'مجاني · بلا إعلانات',
-    icon: 'assets/play/zelquavex.png',
-    pkg: 'com.vorqali.nexumir.zelquavex'
   }
 ];
 
 const playFilters = [
-  { id: 'all', en: 'All on Play (19)', ar: 'الكل (19)' },
-  { id: 'game', en: 'Games (14)', ar: 'ألعاب (14)' },
-  { id: 'app', en: 'Apps & Utilities (5)', ar: 'تطبيقات وأدوات (5)' }
+  { id: 'all', en: 'All on Play (15)', ar: 'الكل (15)' },
+  { id: 'game', en: 'Games (11)', ar: 'ألعاب (11)' },
+  { id: 'app', en: 'Apps & Utilities (4)', ar: 'تطبيقات وأدوات (4)' }
 ];
 
 let activePlayFilter = 'all';
