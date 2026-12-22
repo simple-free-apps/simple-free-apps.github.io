@@ -14,7 +14,7 @@ const products = [
     sacPrice: 20,
     video: 'https://www.youtube.com/watch?v=X3z5HdDfmYY',
     play: 'https://play.google.com/store/apps/details?id=com.gr8.games.liquidsortpuzzle',
-    codPrice: 14
+    codPrice: 16
   },
   {
     name: 'Soravel: Puzzle Pack 5-in-1',
@@ -26,11 +26,9 @@ const products = [
     desc: 'Five offline puzzle games in one hub: light paths, tactical sliding, mosaics, kite escape and prism blocks.',
     descAr: 'خمس ألعاب ألغاز دون اتصال في مركز واحد: مسارات ضوئية وانزلاق تكتيكي وفسيفساء وطائرات ورقية وكتل منشورية.',
     img: 'assets/catalog/bundle5in1-hero.jpg',
-    codester: 'https://www.codester.com/items/76186/puzzle-pack-5-in-1-kotlin-android-game-bundle?ref=Gr8Man',
     sellanycode: 'https://www.sellanycode.com/item.php?id=28630',
     sacPrice: 29,
-    video: 'https://www.youtube.com/watch?v=XFTPVgakCII',
-    codPrice: 14
+    video: 'https://www.youtube.com/watch?v=XFTPVgakCII'
   },
   {
     name: 'Orvaleth: Clockwork Spires',
@@ -42,12 +40,10 @@ const products = [
     desc: 'Build marble contraptions across clockwork worlds, then experiment in a 5×5 in-game level workshop.',
     descAr: 'ابنِ آلات للكرات في عوالم آلية، وجرّب في محرر مراحل داخل اللعبة بحجم 5×5.',
     img: 'assets/catalog/orvaleth-hero.jpg',
-    codester: 'https://www.codester.com/items/76144/orvaleth-godot-3d-clockwork-puzzle-game?ref=Gr8Man',
     sellanycode: 'https://www.sellanycode.com/item.php?id=28633',
     sacPrice: 20,
     video: 'https://www.youtube.com/watch?v=um0hAMs7dpY',
-    play: 'https://play.google.com/store/apps/details?id=com.valkora.serenth.orvaleth',
-    codPrice: 14
+    play: 'https://play.google.com/store/apps/details?id=com.valkora.serenth.orvaleth'
   },
   {
     name: 'Trelovix (NeonBlocks)',
@@ -59,9 +55,7 @@ const products = [
     desc: 'Prism-block puzzles with Campaign, Classic Endless, Timed Blitz and a Daily Challenge.',
     descAr: 'ألغاز كتل منشورية مع الحملة والوضع اللانهائي والسباق المحدد والتحدي اليومي.',
     img: 'assets/catalog/trelovix-hero.jpg',
-    codester: 'https://www.codester.com/items/76112/trelovix-500-levels-block-puzzle-kotlin?ref=Gr8Man',
-    video: 'https://www.youtube.com/watch?v=_OlZw89RxwE',
-    codPrice: 14
+    video: 'https://www.youtube.com/watch?v=_OlZw89RxwE'
   },
   {
     name: 'Zelquavex (ArrowEscape)',
@@ -73,9 +67,7 @@ const products = [
     desc: 'Slide circuit pieces to the exit, charge relays and solve a new deterministic daily board.',
     descAr: 'حرّك قطع الدوائر إلى المخرج واشحن المرحّلات وحل لوحة يومية حتمية جديدة.',
     img: 'assets/catalog/zelquavex-hero.jpg',
-    codester: 'https://www.codester.com/items/76106/zelquavex-1-200-circuit-puzzles-android?ref=Gr8Man',
-    video: 'https://www.youtube.com/watch?v=49QDPeaT32k',
-    codPrice: 14
+    video: 'https://www.youtube.com/watch?v=49QDPeaT32k'
   },
   {
     name: 'Kivorivane',
@@ -87,10 +79,8 @@ const products = [
     desc: 'Plan non-colliding escape paths for paper kites across six scenic chapters, plus daily flights.',
     descAr: 'خطّط لمسارات خروج آمنة للطائرات الورقية عبر ستة فصول، مع رحلات يومية.',
     img: 'assets/catalog/kivorivane-hero.jpg',
-    codester: 'https://www.codester.com/items/76093/kivorivane-1000-levels-kite-escape-kotlin?ref=Gr8Man',
     video: 'https://www.youtube.com/watch?v=1FEwvlkDMkw',
-    play: 'https://play.google.com/store/apps/details?id=com.mirveki.savureth.kivorivane',
-    codPrice: 14
+    play: 'https://play.google.com/store/apps/details?id=com.mirveki.savureth.kivorivane'
   },
   {
     name: 'Veyravel',
@@ -102,11 +92,9 @@ const products = [
     desc: 'Pilot a courier drone through four floating regions, dodge telegraphed threats and upgrade between waves.',
     descAr: 'قد طائرة توصيل عبر أربع مناطق عائمة، وتفادَ الأخطار وطوّرها بين الموجات.',
     img: 'assets/catalog/veyravel-hero.jpg',
-    codester: 'https://www.codester.com/items/76079/veyravel-3d-android-action-game-godot?ref=Gr8Man',
     sellanycode: 'https://www.sellanycode.com/item.php?id=28634',
     sacPrice: 20,
-    video: 'https://www.youtube.com/watch?v=i2OG4xjzQNc',
-    codPrice: 14
+    video: 'https://www.youtube.com/watch?v=i2OG4xjzQNc'
   },
   {
     name: 'Tessavora',
@@ -118,10 +106,8 @@ const products = [
     desc: 'Fit and rotate mosaic pieces, then create your own guaranteed-solvable silhouettes in the board designer.',
     descAr: 'رتّب قطع الفسيفساء ودوّرها، وصمّم أشكالاً قابلة للحل في محرر اللوحات.',
     img: 'assets/catalog/tessavora-hero.jpg',
-    codester: 'https://www.codester.com/items/76001/tessavora-mosaic-puzzle-android-game?ref=Gr8Man',
     video: 'https://www.youtube.com/watch?v=pxO0F_5HY-4',
-    play: 'https://play.google.com/store/apps/details?id=com.dralvoni.senvarek.tessavora',
-    codPrice: 14
+    play: 'https://play.google.com/store/apps/details?id=com.dralvoni.senvarek.tessavora'
   },
   {
     name: 'PillarGlide',
@@ -133,9 +119,7 @@ const products = [
     desc: 'Tactical sliding puzzles plus AI and pass-and-play duels, a daily trial and a visual level studio.',
     descAr: 'ألغاز انزلاق تكتيكية ومواجهات ضد الذكاء الاصطناعي أو لاعب آخر، مع تحدٍ يومي واستوديو مراحل.',
     img: 'assets/catalog/pillarglide-hero.jpg',
-    codester: 'https://www.codester.com/items/75998/pillarglide-tactical-slide-game-kotlin?ref=Gr8Man',
-    video: 'https://www.youtube.com/watch?v=5tzqqfIUVZI',
-    codPrice: 14
+    video: 'https://www.youtube.com/watch?v=5tzqqfIUVZI'
   },
   {
     name: 'LanternLoom',
@@ -147,10 +131,8 @@ const products = [
     desc: 'Rotate light-path pieces to illuminate each lantern. Includes an offline hint solver and Arabic RTL.',
     descAr: 'دوّر قطع مسار الضوء لإنارة الفوانيس، مع حلّال تلميحات يعمل دون اتصال ودعم العربية RTL.',
     img: 'assets/catalog/lanternloom-hero.jpg',
-    codester: 'https://www.codester.com/items/75956/lanternloom-light-path-puzzle-game-for-android?ref=Gr8Man',
     video: 'https://www.youtube.com/watch?v=4_4Zvb88QS8',
-    play: 'https://play.google.com/store/apps/details?id=com.tavrolin.quemsy.lanternloom',
-    codPrice: 14
+    play: 'https://play.google.com/store/apps/details?id=com.tavrolin.quemsy.lanternloom'
   }
 ];
 
@@ -476,13 +458,21 @@ function renderProducts() {
 
     const links = document.createElement('div');
     links.className = 'product-links';
-    const c = document.createElement('a');
-    c.href = addTracking(p.codester, `codester-${i + 1}`);
-    c.rel = 'noopener';
-    c.dataset.en = `Codester · $${p.codPrice}`;
-    c.dataset.ar = `Codester · $${p.codPrice}`;
-    c.textContent = c.dataset.en;
-    links.append(c);
+    if (p.codester) {
+      const c = document.createElement('a');
+      c.href = addTracking(p.codester, `codester-${i + 1}`);
+      c.rel = 'noopener';
+      c.dataset.en = `Codester · $${p.codPrice}`;
+      c.dataset.ar = `Codester · $${p.codPrice}`;
+      c.textContent = c.dataset.en;
+      links.append(c);
+    } else if (!p.sellanycode) {
+      const note = document.createElement('span');
+      note.dataset.en = 'Source license not currently for sale';
+      note.dataset.ar = 'ترخيص الكود غير متاح للبيع حالياً';
+      note.textContent = ar ? note.dataset.ar : note.dataset.en;
+      links.append(note);
+    }
 
     if (p.sellanycode) {
       const s = document.createElement('a');
