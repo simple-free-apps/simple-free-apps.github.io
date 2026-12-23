@@ -124,7 +124,7 @@
     ],
   };
 
-  // Kivorivane directional kite levels: U, D, L, R
+  // Unused directional kite levels retained for internal engine compatibility
   const KITE_LEVELS = [
     {
       size: 3,
@@ -167,10 +167,10 @@
       titleAr: 'لغز فرز السوائل',
       instEn: 'Tap a flask to pick its top color, then tap a matching or empty flask.',
       instAr: 'انقر على قارورة لالتقاط اللون العلوي ثم انقر على قارورة مطابقة أو فارغة.',
-      eyebrowEn: 'FULL NATIVE ANDROID PROJECT',
-      eyebrowAr: 'مشروع أندرويد كامل بلغة Kotlin',
-      ctaTitleEn: 'Liquid Sort Puzzle Source Kit',
-      ctaTitleAr: 'حزمة كود لعبة فرز السوائل',
+      eyebrowEn: 'ANDROID PUZZLE',
+      eyebrowAr: 'لعبة ألغاز أندرويد',
+      ctaTitleEn: 'Liquid Sort Puzzle',
+      ctaTitleAr: 'لعبة فرز السوائل',
       ctaDescEn: 'Multi-chapter Kotlin + Jetpack Compose puzzle game with locked flasks, hint solver, EN/AR UI, and dual withAds/noAds build flavors.',
       ctaDescAr: 'لعبة ألغاز متعددة الفصول بـ Kotlin وJetpack Compose مع قوارير مقفلة وحلّال تلميحات ودعم عربي/إنجليزي وبنيتي withAds وnoAds.',
       bulletsEn: ['Procedural chapters & locked flasks', 'Certified BFS hint solver', 'Dual noAds & withAds flavors'],
@@ -184,69 +184,16 @@
       codesterBulletsEn: ['Procedural chapters & locked flasks', 'Certified BFS hint solver', 'Bilingual EN/AR RTL interface & procedural audio'],
       codesterBulletsAr: ['فصول متدرجة وقوارير مقفلة', 'حلّال تلميحات BFS موثوق', 'واجهة ثنائية اللغة عربي/إنجليزي وأصوات مدمجة'],
       links: [
-        { labelEn: 'Codester · $16', labelAr: 'Codester · 16$', url: 'https://www.codester.com/items/64630/liquid-sort-puzzle-kotlin-android-game-template?ref=Gr8Man', primary: true },
-        { labelEn: 'SellAnyCode · $20', labelAr: 'SellAnyCode · 20$', url: 'https://www.sellanycode.com/item/28631/liquid-sort-puzzle-kotlin-jetpack-compose-android-game', primary: false },
         { labelEn: 'Play Store Demo', labelAr: 'تجربة Google Play', url: 'https://play.google.com/store/apps/details?id=com.gr8.games.liquidsortpuzzle', primary: false },
       ],
     },
-    lantern: {
-      titleEn: 'LanternLoom: Light Path',
-      titleAr: 'LanternLoom: مسارات الضوء',
-      instEn: 'Tap any mirror (/ or \\) to rotate 90° and steer the amber beam into the lantern.',
-      instAr: 'انقر على أي مرآة لتدويرها 90° وتوجيه شعاع الضوء نحو الفانوس.',
-      eyebrowEn: 'INCLUDED IN SORAVEL 5-IN-1',
-      eyebrowAr: 'ضمن حزمة Soravel 5 في 1',
-      ctaTitleEn: 'LanternLoom & Soravel 5-in-1 Pack',
-      ctaTitleAr: 'LanternLoom وحزمة Soravel 5 في 1',
-      ctaDescEn: '48 handcrafted optical levels in LanternLoom — or get all 5 Kotlin & Compose puzzle games (1,928+ levels) in one studio source pack.',
-      ctaDescAr: '48 مرحلة ضوئية في LanternLoom — أو احصل على 5 ألعاب كاملة (+1,928 مرحلة) في حزمة مصدر واحدة.',
-      bulletsEn: ['5 full games in Soravel bundle (1,928+ levels)', '54/54 verified JVM unit tests', 'Complete Kotlin & Compose source pack on SellAnyCode ($29)'],
-      bulletsAr: ['5 ألعاب كاملة في حزمة Soravel (+1,928 مرحلة)', '54/54 اختبار وحدة ناجح', 'حزمة مصدر Kotlin وCompose كاملة على SellAnyCode (29$)'],
-      codesterEyebrowEn: 'NATIVE ANDROID OPTICAL PUZZLE',
-      codesterEyebrowAr: 'لعبة ألغاز ضوئية أصلية لأندرويد',
-      codesterTitleEn: 'LanternLoom: Light Path Puzzle',
-      codesterTitleAr: 'LanternLoom: ألغاز مسارات الضوء',
-      codesterDescEn: '48 handcrafted optical beam levels built with Kotlin & Jetpack Compose, offline BFS hint solver, procedural graphics, and bilingual EN/AR RTL UI.',
-      codesterDescAr: '48 مرحلة ضوئية مصممة بعناية بلغة Kotlin وJetpack Compose مع حلّال تلميحات يعمل دون اتصال ورسومات Canvas ودعم العربية RTL.',
-      codesterBulletsEn: ['48 handcrafted optical beam levels across 4 chapters', '54/54 verified JVM unit tests & offline hint solver', 'Bilingual EN/AR RTL interface & dual Gradle flavors'],
-      codesterBulletsAr: ['48 مرحلة ضوئية عبر 4 فصول', '54/54 اختبار وحدة ناجح وحلّال تلميحات دون اتصال', 'واجهة ثنائية اللغة EN/AR وبنيتا بناء منظمتان'],
-      links: [
-        { labelEn: 'Soravel on SellAnyCode · $29', labelAr: 'Soravel على SellAnyCode · 29$', url: 'https://www.sellanycode.com/item/28630/soravel-puzzle-pack-5in1-kotlin-android-game-bundle', primary: true },
-        { labelEn: 'Play Store Demo', labelAr: 'تجربة Google Play', url: 'https://play.google.com/store/apps/details?id=com.tavrolin.quemsy.lanternloom', primary: false },
-      ],
-    },
-    kite: {
-      titleEn: 'Kivorivane: Kite Escape',
-      titleAr: 'Kivorivane: هروب الطائرات',
-      instEn: 'Tap a directional kite with a clear path to the edge so it flies off without colliding.',
-      instAr: 'انقر على طائرة ورقية مسارها مفتوح حتى الحافة لتنطلق دون اصطدام.',
-      eyebrowEn: '1,200 LEVELS · FULL SOURCE KIT',
-      eyebrowAr: '1,200 مرحلة · حزمة مصدر كاملة',
-      ctaTitleEn: 'Kivorivane Full Source Kit',
-      ctaTitleAr: 'حزمة كود Kivorivane الكاملة',
-      ctaDescEn: '1,200 deterministic paper-kite escape boards across 6 chapters plus daily puzzles, EN/AR RTL UI, and AdMob test integration.',
-      ctaDescAr: '1,200 لوحة هروب حتمية عبر 6 فصول مع تحدٍ يومي ودعم العربية RTL وتكامل AdMob.',
-      bulletsEn: ['1,200 deterministic generated boards', 'Included in Soravel 5-in-1 on SellAnyCode ($29)', 'Complete offline EN & AR reskin guides'],
-      bulletsAr: ['1,200 مرحلة حتمية مولّدة', 'ضمن حزمة Soravel 5 في 1 على SellAnyCode (29$)', 'دليل تعديل كامل بالعربية والإنجليزية'],
-      codesterEyebrowEn: '1,200 LEVELS · KOTLIN PUZZLE',
-      codesterEyebrowAr: '1,200 مرحلة · لعبة ألغاز Kotlin',
-      codesterTitleEn: 'Kivorivane: Kite Escape',
-      codesterTitleAr: 'Kivorivane: هروب الطائرات الورقية',
-      codesterDescEn: '1,200 deterministic paper-kite escape boards across 6 chapters plus daily puzzles, pure-Kotlin board logic, EN/AR RTL UI, and dual Gradle flavors.',
-      codesterDescAr: '1,200 لوحة هروب حتمية عبر 6 فصول مع تحدٍ يومي ومنطق Kotlin صافي وواجهة عربية/إنجليزية RTL.',
-      codesterBulletsEn: ['1,200 deterministic generated boards across 6 chapters', 'Daily puzzle flight challenge & local achievements', 'Complete offline EN & AR documentation guides'],
-      codesterBulletsAr: ['1,200 مرحلة حتمية عبر 6 فصول', 'تحدي طيران يومي وإنجازات محلية', 'دليل تعديل متكامل بالعربية والإنجليزية'],
-      links: [
-        { labelEn: 'Soravel on SellAnyCode · $29', labelAr: 'Soravel على SellAnyCode · 29$', url: 'https://www.sellanycode.com/item/28630/soravel-puzzle-pack-5in1-kotlin-android-game-bundle', primary: true },
-        { labelEn: 'Play Store Demo', labelAr: 'تجربة Google Play', url: 'https://play.google.com/store/apps/details?id=com.mirveki.savureth.kivorivane', primary: false },
-      ],
-    },
+
   };
 
   const urlParams = new URLSearchParams(location.search);
   const urlGame = urlParams.get('game');
   const isCodesterDemo = urlParams.get('source') === 'codester';
-  let activeGame = (urlGame === 'liquid' || urlGame === 'lantern' || urlGame === 'kite') ? urlGame : 'liquid';
+  let activeGame = 'liquid';
   let stageIdx = 0;
   let moves = 0;
   let solved = false;
@@ -273,8 +220,8 @@
     }
     const introLead = document.querySelector('.demo-intro p.lead');
     if (introLead) {
-      introLead.dataset.en = 'Three lightweight browser previews illustrating the core gameplay loops of our native Kotlin & Jetpack Compose Android puzzle engines.';
-      introLead.dataset.ar = 'ثلاث معاينات تفاعلية خفيفة توضح جوهر آليات اللعب في محركات الألغاز الأصلية بلغة Kotlin وJetpack Compose.';
+      introLead.dataset.en = 'Try three stages from our Liquid Sort browser puzzle preview.';
+      introLead.dataset.ar = 'جرّب ثلاث مراحل من معاينة لعبة فرز السوائل في المتصفح.';
       introLead.textContent = isAr() ? introLead.dataset.ar : introLead.dataset.en;
     }
     const disclosureEl = document.querySelector('.demo-cta-panel .disclosure');
@@ -667,7 +614,7 @@
 
   document.querySelectorAll('.demo-tab').forEach((btn) => {
     btn.addEventListener('click', () => {
-      activeGame = btn.dataset.game;
+      activeGame = 'liquid';
       stageIdx = 0;
       initStage();
     });

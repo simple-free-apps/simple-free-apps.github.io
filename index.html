@@ -2,10 +2,10 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gr8 Apps &amp; Games Studio | Android Games, Inkear, Source Kits, IT Certification Practice Exams &amp; Data Tools</title>
-<meta name="title-en" content="Gr8 Apps &amp; Games Studio | Android Games, Inkear, Source Kits, IT Certification Practice Exams &amp; Data Tools">
-<meta name="title-ar" content="استوديو Gr8 للتطبيقات والألعاب | Inkear، ألعاب أندرويد وحزم المطورين">
-<meta name="description" content="Play Sara Chess Coach and Professor Gizmo on Android. Explore Inkear offline transcription, open-source Compose starters, and Kotlin &amp; Godot source kits, plus IT certification practice exams and data tools for developers.">
+<title>Gr8 Studio — Android Apps &amp; Games</title>
+<meta name="title-en" content="Gr8 Studio — Android Apps &amp; Games">
+<meta name="title-ar" content="استوديو Gr8 — تطبيقات وألعاب أندرويد">
+<meta name="description" content="Discover Gr8 Studio: chess coaching, physics puzzles, Tarneeb, Basra and private offline transcription with Inkear.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://simple-free-apps.github.io/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%239ff0ce'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='28' fill='%230b101a'%3EGr8%3C/text%3E%3C/svg%3E">
@@ -18,14 +18,59 @@
 <meta name="theme-color" content="#0b101a">
 <link rel="stylesheet" href="styles.css">
 <style>
-.course-card { grid-template-columns: minmax(0, 340px) 1fr; }
-.course-thumb { width: 100%; height: auto; aspect-ratio: 750 / 422; object-fit: cover; border-radius: 12px; border: 1px solid #ffffff1c; }
-.tool-head { display: flex; align-items: center; gap: 12px; }
-.tool-icon { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; flex: none; background: #090e17; }
-@media (max-width: 760px) { .course-card { grid-template-columns: 1fr; } }
-</style>
-<script type="application/ld+json">
-[
+:root{--bg:#080c12;--text:#f7f7f4;--muted:#b7bdc6;--accent:#b5f36b;--line:rgba(190,207,219,.13)}
+body.studio-home{background:#080c12;color:var(--text)}
+.studio-home .top{position:sticky;top:0;z-index:20;background:rgba(8,12,18,.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);max-width:none;padding:16px max(20px,calc((100vw - 1260px)/2));gap:18px}
+.studio-home .brand-mark{background:#b5f36b;color:#080c12;border-radius:14px;width:42px;height:42px}
+.studio-home .top nav{gap:22px}
+.studio-home main{max-width:1260px;margin:auto;padding:0 24px}
+.studio-hero{min-height:530px;display:grid;grid-template-columns:1.12fr 1fr;gap:48px;align-items:center;padding:72px 0 58px}
+.studio-hero h1{font-size:clamp(44px,6.2vw,90px);line-height:1.03;letter-spacing:-.065em;margin:18px 0 23px;max-width:750px}
+html[dir=rtl] .studio-hero h1{letter-spacing:0;line-height:1.3;font-size:clamp(38px,5.7vw,72px)}
+.studio-hero .lead{font-size:clamp(17px,2vw,22px);line-height:1.75;max-width:560px;color:#b7bdc6}
+.studio-home .kicker,.studio-home .eyebrow{color:#b5f36b;font-weight:800;letter-spacing:.09em;font-size:12px}
+.studio-home [dir=rtl] .eyebrow,html[dir=rtl] .studio-home .kicker{letter-spacing:0}
+.hero-mosaic{display:grid;grid-template-columns:1fr 1fr;gap:10px;transform:rotate(-2deg);position:relative;isolation:isolate}
+.hero-mosaic:before{content:"";position:absolute;inset:0;z-index:-1;background:#71ba25;filter:blur(120px);opacity:.11}
+.mosaic-tile{display:block;aspect-ratio:1.5;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:#171c26}
+.mosaic-tile img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaic-tile:nth-child(1){grid-column:span 2;aspect-ratio:2.38}
+.mosaic-tile:nth-child(3){background:linear-gradient(135deg,#152429,#432430)}
+.mosaic-tile:nth-child(3) img{object-fit:contain}
+.studio-home .button{background:#b5f36b;color:#09100b;border-radius:12px;font-weight:800}
+.studio-home .button-secondary{background:#151c25;color:#eaf2ec;border:1px solid var(--line)}
+.studio-home .section-heading h2{font-size:clamp(29px,4vw,46px);letter-spacing:-.035em;margin:.35em 0}
+html[dir=rtl] .studio-home .section-heading h2{letter-spacing:0}
+.studio-home section:not(.studio-hero){scroll-margin-top:110px;margin:28px 0 65px}
+.studio-home .section-heading p:not(.kicker){color:var(--muted);line-height:1.7}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.feature-card{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#131922;display:flex;flex-direction:column;min-width:0;box-shadow:0 15px 50px #0003}
+.feature-card .card-visual{height:260px;overflow:hidden;background:#121823;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.card-visual .card-cover{width:100%;height:100%;object-fit:cover}
+.card-portraits{gap:12px;padding:16px;background:radial-gradient(ellipse at center,#5b242a,#1c141c)!important}
+.card-portraits>img{max-width:31%;height:100%;object-fit:contain;border-radius:12px;box-shadow:0 8px 20px #0007}
+.basra .card-portraits{background:radial-gradient(ellipse at center,#22554b,#102522)!important}
+.icon-art{width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:24px;position:relative}
+.icon-art img{height:60%;width:auto;max-width:55%;object-fit:contain;border-radius:28px;box-shadow:0 20px 50px #0008}
+.icon-art span{font-size:54px;color:#ead19b;opacity:.55}
+.card-content{padding:25px;display:flex;flex:1;flex-direction:column;gap:10px}
+.card-content h3{margin:.25em 0;font-size:24px}
+.card-content .app-summary{color:var(--muted);line-height:1.65}
+.card-content .hero-actions{margin-top:auto;padding-top:8px}
+.card-screens{height:124px;display:flex;gap:10px;margin:12px 0}
+.card-screens img{height:100%;width:31%;object-fit:contain;background:#0d1117;border-radius:10px;cursor:zoom-in}
+.premium-inkear{padding:28px;background:linear-gradient(140deg,#12362f,#111922 62%);border:1px solid rgba(181,243,107,.2);border-radius:28px}
+.studio-home .play-grid,.studio-home .oss-grid{gap:16px}
+.studio-home .play-card,.studio-home .oss-card,.studio-home .starter-callout,.studio-home .calculator-section{border:1px solid var(--line);background:#131922;border-radius:20px}
+.studio-home .calculator-section{padding:28px}
+.studio-home .about{background:#10151d;border-top:1px solid var(--line);border-radius:20px;padding:28px}
+.studio-home footer{border-top:1px solid var(--line);padding:25px 24px;max-width:1260px;margin:auto;color:var(--muted)}
+.studio-home .play-badge-img{width:145px;height:auto}
+@media(max-width:900px){.studio-hero{grid-template-columns:1fr;min-height:0;padding-top:50px;gap:24px}.hero-mosaic{transform:none;max-width:640px}.studio-home .top nav{gap:12px;overflow-x:auto}.studio-home .top{padding:12px 16px}.studio-home main{padding:0 16px}.feature-card .card-visual{height:215px}.card-content{padding:18px}}
+@media(max-width:600px){.feature-grid{grid-template-columns:1fr}.studio-hero h1{font-size:49px}.studio-home .top{flex-wrap:wrap}.studio-home .top nav{order:3;width:100%;white-space:nowrap;justify-content:flex-start}.hero-mosaic{gap:7px}.mosaic-tile{border-radius:13px}.premium-inkear{padding:16px}.studio-home section:not(.studio-hero){margin-bottom:40px}.card-content h3{font-size:22px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.app-tools{margin-top:22px}.sealvanta .card-portraits,.kolvellum .card-portraits{background:radial-gradient(ellipse at center,#1e4552,#091821)!important}.studio-home .course-thumb{width:100%;height:auto;aspect-ratio:750/422;object-fit:cover;border-radius:12px}.studio-home .course-card{grid-template-columns:minmax(0,340px) 1fr}.studio-home .tool-head{display:flex;align-items:center;gap:10px}.studio-home .tool-icon{width:44px;height:44px;object-fit:cover;border-radius:10px}.studio-home .card-content .quiet-link{color:#b5f36b}.studio-home .card-portraits img{cursor:zoom-in}@media(max-width:760px){.studio-home .course-card{grid-template-columns:1fr}}</style>
+<script type="application/ld+json">[
   {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -33,8 +78,41 @@
     "url": "https://simple-free-apps.github.io/",
     "sameAs": [
       "https://github.com/simple-free-apps",
-      "https://play.google.com/store/apps/dev?id=7078150569870376778"
+      "https://play.google.com/store/apps/dev?id=7078150569870376778",
+      "https://play.google.com/store/apps/dev?id=8824935146732553890"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Chess Review & Coach With Sara",
+    "operatingSystem": "Android",
+    "applicationCategory": "GameApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.gr8.games.chess.chesswithai"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Physics Sandbox: Gizmo Puzzles",
+    "operatingSystem": "Android",
+    "applicationCategory": "GameApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.gr8.games.crazymachines"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Tarneeb 41: Offline Card Game",
+    "operatingSystem": "Android",
+    "applicationCategory": "GameApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.gr8.games.tarneeb"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Basra Card Game: Offline AI",
+    "operatingSystem": "Android",
+    "applicationCategory": "GameApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.gr8.games.basra"
   },
   {
     "@context": "https://schema.org",
@@ -42,141 +120,32 @@
     "name": "Inkear: Offline Speech to Text",
     "operatingSystem": "Android",
     "applicationCategory": "UtilitiesApplication",
-    "image": "https://simple-free-apps.github.io/assets/inkear/feature.jpg",
     "url": "https://play.google.com/store/apps/details?id=com.gr8.app.inkear"
   },
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Sara Chess Coach: Learn & Play",
+    "name": "Sealvanta: Redact PDF & Photo",
     "operatingSystem": "Android",
-    "applicationCategory": "GameApplication",
-    "image": "https://simple-free-apps.github.io/assets/chess/feature.jpg",
-    "url": "https://play.google.com/store/apps/details?id=com.gr8.games.chess.chesswithai"
+    "applicationCategory": "ProductivityApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.zanvrek.molvira.sealvanta"
   },
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Professor Gizmo Physics Puzzle",
+    "name": "Kolvellum: Offline PDF & Scan",
     "operatingSystem": "Android",
-    "applicationCategory": "GameApplication",
-    "image": "https://simple-free-apps.github.io/assets/psycho/feature.png",
-    "url": "https://play.google.com/store/apps/details?id=com.gr8.games.crazymachines"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Soravel: Puzzle Pack 5-in-1 (Kotlin & Jetpack Compose Source Code)",
-    "image": "https://simple-free-apps.github.io/assets/catalog/bundle5in1-hero.jpg",
-    "description": "Five full offline Android puzzle games in Kotlin & Jetpack Compose with 1,928+ campaign levels and EN/AR reskin guides.",
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "29.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://www.sellanycode.com/item.php?id=28630"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Liquid Sort Puzzle (Kotlin & Jetpack Compose Source Code)",
-    "image": "https://simple-free-apps.github.io/assets/catalog/liquidsort-hero.jpg",
-    "description": "Water-sort puzzles with hidden layers, keyed flasks, chapter trials and a certified hint solver in Kotlin and Jetpack Compose.",
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "16.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://www.codester.com/items/64630/liquid-sort-puzzle-kotlin-android-game-template?ref=Gr8Man"
-      },
-      {
-        "@type": "Offer",
-        "price": "20.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://www.sellanycode.com/item.php?id=28631"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Orvaleth: Clockwork Spires (Godot 4 3D Android Game Source Code)",
-    "image": "https://simple-free-apps.github.io/assets/catalog/orvaleth-hero.jpg",
-    "description": "60-level 3D marble contraption puzzle game across four clockwork worlds with a 5x5 in-game workshop in Godot 4.",
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "20.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://www.sellanycode.com/item.php?id=28633"
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Veyravel (Godot 4 3D Action Roguelite Android Source Code)",
-    "image": "https://simple-free-apps.github.io/assets/catalog/veyravel-hero.jpg",
-    "description": "36-mission 3D courier drone action roguelite across four floating regions with wave upgrades in Godot 4.",
-    "offers": [
-      {
-        "@type": "Offer",
-        "price": "20.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://www.sellanycode.com/item.php?id=28634"
-      }
-    ]
+    "applicationCategory": "ProductivityApplication",
+    "url": "https://play.google.com/store/apps/details?id=com.brenvola.kestrium.kolvellum"
   }
-]
-</script>
+]</script>
 <script src="app.js" defer></script>
-</head>
-<body>
-<header class="top">
-  <a class="brand" href="#home"><span class="brand-mark">Gr8</span><span>GR8 <b>STUDIO</b></span></a>
-  <nav>
-    <a href="#inkear" data-en="Inkear" data-ar="إنكير">Inkear</a>
-    <a href="android-games/" data-en="Android games" data-ar="ألعاب أندرويد">Android games</a>
-    <a href="demo/" data-en="Live Demos" data-ar="تجارب حية">Live Demos</a>
-    <a href="#catalog" data-en="Source kits" data-ar="حزم المصدر">Source kits</a>
-    <a href="#practice-exams" data-en="Practice exams" data-ar="اختبارات تدريبية">Practice exams</a>
-    <a href="#data-tools" data-en="Data tools" data-ar="أدوات البيانات">Data tools</a>
-  </nav>
-  <button id="language" class="lang" aria-label="Switch language">العربية</button>
-</header>
-
+</head><body class="studio-home">
+<header class="top"><a class="brand" href="#home"><span class="brand-mark">Gr8</span><span>GR8 <b>STUDIO</b></span></a><nav aria-label="Main navigation"><a class="quiet-link" href="#games" data-en="Games" data-ar="الألعاب">Games</a><a class="quiet-link" href="#apps" data-en="Apps" data-ar="التطبيقات">Apps</a><a class="quiet-link" href="#play-all" data-en="Portfolio" data-ar="المجموعة">Portfolio</a><a class="quiet-link" href="#catalog" data-en="For developers" data-ar="للمطورين">For developers</a><a class="quiet-link" href="#about" data-en="About" data-ar="عن الاستوديو">About</a></nav><button id="language" class="lang" aria-label="Switch language">العربية</button></header>
 <main id="home">
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="kicker" data-en="ANDROID APPS · GAMES · DEVELOPER KITS" data-ar="تطبيقات أندرويد · ألعاب · حزم للمطورين">ANDROID APPS · GAMES · DEVELOPER KITS</p>
-      <h1 data-en="Play, learn, build." data-ar="العب، تعلّم، وابنِ.">Play, learn, build.</h1>
-      <p class="lead" data-en="Meet Sara, solve physics contraptions, transcribe privately with Inkear, or start your next Android game with a complete source kit." data-ar="تعرّف إلى سارة، وحلّ ألغاز الآلات الفيزيائية، وفرّغ الصوت بخصوصية مع إنكير، أو ابدأ لعبتك القادمة بحزمة مصدر أندرويد متكاملة.">Meet Sara, solve physics contraptions, transcribe privately with Inkear, or start your next Android game with a complete source kit.</p>
-      <div class="hero-actions">
-        <a class="button" href="#apps" data-en="Explore the apps ↓" data-ar="استكشف التطبيقات ↓">Explore the apps ↓</a>
-        <a class="button button-secondary" href="demo/" data-en="Play interactive browser demos ↗" data-ar="جرّب الألغاز في المتصفح ↗">Play interactive browser demos ↗</a>
-        <a class="button button-secondary" href="#catalog" data-en="Source kits &amp; free starter" data-ar="الحزم والقالب المجاني">Source kits &amp; free starter</a>
-      </div>
-    </div>
-    <div class="hero-art">
-      <img src="assets/chess/feature.jpg" alt="Sara Chess Coach: an AI coach explains key chess moves" fetchpriority="high">
-    </div>
-  </section>
-
-  <section id="apps" class="apps-section">
-    <div class="section-heading">
-      <p class="kicker" data-en="MADE TO BE USED, NOT JUST SCROLLED PAST" data-ar="تطبيقات وألعاب صُممت لتُستخدم">MADE TO BE USED, NOT JUST SCROLLED PAST</p>
-      <h2 data-en="Featured apps &amp; games" data-ar="تطبيقات وألعاب مختارة">Featured apps &amp; games</h2>
-      <p data-en="Real features from our Google Play releases. Click any screenshot to inspect it full-size." data-ar="ميزات حقيقية من إصداراتنا على Google Play. انقر على أي لقطة لعرضها بالحجم الكامل.">Real features from our Google Play releases. Click any screenshot to inspect it full-size.</p>
-    </div>
-
-    <article class="showcase showcase-inkear" id="inkear">
+<section class="studio-hero"><div><p class="kicker" data-en="INDEPENDENT ANDROID STUDIO" data-ar="استوديو مستقل لتطبيقات أندرويد">INDEPENDENT ANDROID STUDIO</p><h1 data-en="Play. Think. Make every day better." data-ar="العب. فكّر. واجعل يومك أفضل.">Play. Think. Make every day better.</h1><p class="lead" data-en="Original games, clever tools, and useful everyday experiences. Discover a world of play and practical creativity from Gr8 Studio." data-ar="ألعاب أصلية وأدوات ذكية وتجارب مفيدة لحياتك اليومية. اكتشف عالم اللعب والإبداع العملي من استوديو Gr8.">Original games, clever tools, and useful everyday experiences. Discover a world of play and practical creativity from Gr8 Studio.</p><div class="hero-actions"><a class="button" href="#games" data-en="Explore games ↓" data-ar="استكشف الألعاب ↓">Explore games ↓</a><a class="button button-secondary" href="#apps" data-en="Discover apps ↓" data-ar="استكشف التطبيقات ↓">Discover apps ↓</a></div></div><div class="hero-mosaic"><a class="mosaic-tile" href="#chess" aria-label="Chess coaching"><img src="assets/chess/feature.jpg" alt="Chess coaching with Sara" fetchpriority="high"></a><a class="mosaic-tile" href="#psycho" aria-label="Physics puzzles"><img src="assets/psycho/feature.png" alt="Physics Sandbox: Gizmo Puzzles" loading="lazy"></a><a class="mosaic-tile" href="#inkear" aria-label="Inkear"><img src="assets/inkear/feature.jpg" alt="Inkear offline transcription" loading="lazy"></a></div></section>
+<section id="games"><div class="section-heading"><p class="kicker" data-en="01 / GAMES" data-ar="01 / الألعاب">01 / GAMES</p><h2 data-en="Find your next favorite game" data-ar="اكتشف لعبتك المفضلة التالية">Find your next favorite game</h2><p data-en="From thoughtful puzzles to classic card games, built for Android." data-ar="من الألغاز الذكية إلى ألعاب الورق الكلاسيكية، مصممة لأندرويد.">From thoughtful puzzles to classic card games, built for Android.</p></div><div class="feature-grid"><article class="feature-card chess" id="chess"><div class="card-visual "><img class="card-cover" src="assets/chess/feature.jpg" alt="Chess Review &amp; Coach With Sara" loading="lazy"></div><div class="card-content"><div class="app-heading"><img class="app-icon" src="assets/chess/icon.png" alt="" loading="lazy"><div><p class="eyebrow" data-en="CHESS · VOICE COACH" data-ar="شطرنج · مدربة صوتية">CHESS · VOICE COACH</p><h3 data-en="Chess Review &amp; Coach With Sara" data-ar="شطرنج مع سارة">Chess Review &amp; Coach With Sara</h3></div></div><p class="app-summary" data-en="Learn from your own games. Sara explains your mistakes by voice and text, with 50,000 practice puzzles and offline analysis." data-ar="تعلّم من مبارياتك. تشرح سارة أخطاءك بالصوت والكتابة مع 50,000 لغز تدريبي وتحليل دون اتصال.">Learn from your own games. Sara explains your mistakes by voice and text, with 50,000 practice puzzles and offline analysis.</p><div class="screens card-screens"><img src="assets/chess/screen1.jpg" alt="Chess Review &amp; Coach With Sara screenshot" loading="lazy"><img src="assets/chess/screen3.jpg" alt="Chess Review &amp; Coach With Sara screenshot" loading="lazy"><img src="assets/chess/screen5.png" alt="Chess Review &amp; Coach With Sara screenshot" loading="lazy"></div><div class="hero-actions"><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.gr8.games.chess.chesswithai&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=chess"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get it on Google Play" data-alt-en="Get it on Google Play" data-alt-ar="احصل عليه من Google Play" width="646" height="250" loading="lazy"></a></div></div></article><article class="feature-card psycho" id="psycho"><div class="card-visual "><img class="card-cover" src="assets/psycho/feature.png" alt="Physics Sandbox: Gizmo Puzzles" loading="lazy"></div><div class="card-content"><div class="app-heading"><img class="app-icon" src="assets/psycho/icon.png" alt="" loading="lazy"><div><p class="eyebrow" data-en="PHYSICS · CREATIVE PUZZLES" data-ar="فيزياء · ألغاز إبداعية">PHYSICS · CREATIVE PUZZLES</p><h3 data-en="Physics Sandbox: Gizmo Puzzles" data-ar="ألغاز الفيزياء مع البروفيسور Gizmo">Physics Sandbox: Gizmo Puzzles</h3></div></div><p class="app-summary" data-en="Build machines, solve 216 physics puzzles and create your own chain reactions in the workshop." data-ar="ابنِ آلات، وحلّ 216 لغزًا فيزيائيًا وابتكر تفاعلاتك المتسلسلة في المختبر.">Build machines, solve 216 physics puzzles and create your own chain reactions in the workshop.</p><div class="screens card-screens"><img src="assets/psycho/screen1.jpg" alt="Physics Sandbox: Gizmo Puzzles screenshot" loading="lazy"><img src="assets/psycho/screen2.jpg" alt="Physics Sandbox: Gizmo Puzzles screenshot" loading="lazy"><img src="assets/psycho/screen3.jpg" alt="Physics Sandbox: Gizmo Puzzles screenshot" loading="lazy"></div><div class="hero-actions"><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.gr8.games.crazymachines&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=psycho"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get it on Google Play" data-alt-en="Get it on Google Play" data-alt-ar="احصل عليه من Google Play" width="646" height="250" loading="lazy"></a></div></div></article><article class="feature-card tarneeb" id="tarneeb"><div class="card-visual card-portraits"><img src="assets/studio-2027/tarneeb-1.jpg" alt="Tarneeb 41: Offline Card Game screenshot 1" loading="lazy"><img src="assets/studio-2027/tarneeb-2.jpg" alt="Tarneeb 41: Offline Card Game screenshot 2" loading="lazy"><img src="assets/studio-2027/tarneeb-3.jpg" alt="Tarneeb 41: Offline Card Game screenshot 3" loading="lazy"></div><div class="card-content"><div class="app-heading"><img class="app-icon" src="assets/studio-2027/tarneeb-0.png" alt="" loading="lazy"><div><p class="eyebrow" data-en="CARDS · OFFLINE" data-ar="ورق · دون إنترنت">CARDS · OFFLINE</p><h3 data-en="Tarneeb 41: Offline Card Game" data-ar="طرنيب 41">Tarneeb 41: Offline Card Game</h3></div></div><p class="app-summary" data-en="Bid, choose trumps and play the classic four-player game with your computer partner and two opponents. Matches to 31, 41 or 61." data-ar="زايد واختر الطرنيب والعب لعبة الورق الكلاسيكية مع شريك وخصمين بالذكاء الاصطناعي. مباريات حتى 31 أو 41 أو 61.">Bid, choose trumps and play the classic four-player game with your computer partner and two opponents. Matches to 31, 41 or 61.</p><div class="hero-actions"><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.gr8.games.tarneeb&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=tarneeb"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get it on Google Play" data-alt-en="Get it on Google Play" data-alt-ar="احصل عليه من Google Play" width="646" height="250" loading="lazy"></a><a class="quiet-link" href="https://www.youtube.com/watch?v=htPoEvwK7Cs" target="_blank" rel="noopener" data-en="▶ Watch trailer" data-ar="▶ شاهد الفيديو">▶ Watch trailer</a></div></div></article><article class="feature-card basra" id="basra"><div class="card-visual card-portraits"><img src="assets/studio-2027/basra-1.jpg" alt="Basra Card Game: Offline AI screenshot 1" loading="lazy"><img src="assets/studio-2027/basra-2.jpg" alt="Basra Card Game: Offline AI screenshot 2" loading="lazy"><img src="assets/studio-2027/basra-3.jpg" alt="Basra Card Game: Offline AI screenshot 3" loading="lazy"></div><div class="card-content"><div class="app-heading"><img class="app-icon" src="assets/studio-2027/basra-0.png" alt="" loading="lazy"><div><p class="eyebrow" data-en="CARDS · OFFLINE" data-ar="ورق · دون إنترنت">CARDS · OFFLINE</p><h3 data-en="Basra Card Game: Offline AI" data-ar="الباصرة">Basra Card Game: Offline AI</h3></div></div><p class="app-summary" data-en="Face four talking rivals, compete for the Basra Cup and share a challenge code with friends. Capture cards and clear the table." data-ar="واجه أربعة خصوم ناطقين، ونافس على كأس الباصرة وشارك أصدقاءك رمز التحدي. اجمع الأوراق ونظّف الطاولة.">Face four talking rivals, compete for the Basra Cup and share a challenge code with friends. Capture cards and clear the table.</p><div class="hero-actions"><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.gr8.games.basra&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=basra"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get it on Google Play" data-alt-en="Get it on Google Play" data-alt-ar="احصل عليه من Google Play" width="646" height="250" loading="lazy"></a><a class="quiet-link" href="https://www.youtube.com/watch?v=FCw2sViivHw" target="_blank" rel="noopener" data-en="▶ Watch trailer" data-ar="▶ شاهد الفيديو">▶ Watch trailer</a></div></div></article></div></section>
+<section id="apps"><div class="section-heading"><p class="kicker" data-en="02 / APPS" data-ar="02 / التطبيقات">02 / APPS</p><h2 data-en="Useful technology in your pocket" data-ar="تقنية مفيدة بين يديك">Useful technology in your pocket</h2><p data-en="Practical apps built for real life." data-ar="تطبيقات عملية صُممت لحياتك اليومية.">Practical apps built for real life.</p></div><article class="showcase premium-inkear" id="inkear">
       <div class="showcase-media">
         <img class="feature-art" src="assets/inkear/feature.jpg" alt="Inkear offline speech to text promotional artwork" loading="lazy">
         <div class="screens">
@@ -210,94 +179,9 @@
           <a class="quiet-link" href="https://github.com/simple-free-apps/offline-speech-to-text-android-guide" data-en="Offline STT benchmark guide ↗" data-ar="دليل التفريغ ومقياس الأداء ↗">Offline STT benchmark guide ↗</a>
         </div>
       </div>
-    </article>
-
-    <article class="showcase" id="chess">
-      <div class="showcase-media">
-        <img class="feature-art" src="assets/chess/feature.jpg" alt="Sara Chess Coach chess coach feature graphic" loading="lazy">
-        <div class="screens">
-          <img src="assets/chess/screen1.jpg" alt="Sara explains game reviews by voice and text" loading="lazy">
-          <img src="assets/chess/screen4.png" alt="Online chess, arenas and live games" loading="lazy">
-          <img src="assets/chess/screen5.png" alt="50,000 practice puzzles, Storm and duels" loading="lazy">
-          <img src="assets/chess/screen3.jpg" alt="Sara review and move analysis" loading="lazy">
-        </div>
-      </div>
-      <div class="showcase-copy">
-        <div class="app-heading">
-          <img class="app-icon" src="assets/chess/icon.png" alt="Sara Chess Coach app icon" loading="lazy">
-          <div>
-            <p class="eyebrow" data-en="CHESS · COACHING · ONLINE" data-ar="شطرنج · تدريب صوتي · أونلاين">CHESS · COACHING · ONLINE</p>
-            <h3 data-en="Sara Chess Coach: Learn &amp; Play" data-ar="شطرنج مع سارة: تعلّم والعب">Sara Chess Coach: Learn &amp; Play</h3>
-          </div>
-        </div>
-        <p class="app-summary" data-en="Play, train and review your games with Sara, a personal chess coach who explains key moves by voice and in writing in English or Arabic." data-ar="العب وتدرّب وراجع مبارياتك مع سارة، مدرّبة شطرنج شخصية تشرح النقلات المهمة بالصوت والكتابة بالعربية أو الإنجليزية.">Play, train and review your games with Sara, a personal chess coach who explains key moves by voice and in writing in English or Arabic.</p>
-        <ul class="features">
-          <li data-en="50,000 practice puzzles, Puzzle Storm, and code-based duels." data-ar="50,000 لغز تدريبي، وتحدي Puzzle Storm، ومواجهات برمز.">50,000 practice puzzles, Puzzle Storm, and code-based duels.</li>
-          <li data-en="Rated and casual online games, arenas, Chess960, and Hidden Queen." data-ar="مباريات أونلاين مصنّفة وودية، وبطولات أرينا، وشطرنج 960 والوزير المتخفي.">Rated and casual online games, arenas, Chess960, and Hidden Queen.</li>
-          <li data-en="Stockfish 18 at 12 levels, game analysis, PGN import/export, and English/Arabic UI." data-ar="Stockfish 18 في 12 مستوى، وتحليل المباريات، واستيراد وتصدير PGN، وواجهة عربية وإنجليزية.">Stockfish 18 at 12 levels, game analysis, PGN import/export, and English/Arabic UI.</li>
-        </ul>
-        <div class="badges">
-          <span data-en="FREE TO PLAY" data-ar="مجانية للعب">FREE TO PLAY</span>
-          <span data-en="OPTIONAL IN-APP PURCHASES" data-ar="مشتريات اختيارية">OPTIONAL IN-APP PURCHASES</span>
-          <span data-en="ADS" data-ar="تحتوي إعلانات">ADS</span>
-        </div>
-        <div class="hero-actions">
-          <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.gr8.games.chess.chesswithai&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=chesswithsara"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get Sara Chess Coach: Learn &amp; Play on Google Play" data-alt-en="Get Sara Chess Coach: Learn &amp; Play on Google Play" data-alt-ar="احصل على شطرنج مع سارة من Google Play" width="646" height="250" loading="lazy"></a>
-          <a class="quiet-link" href="android-games/#chess" data-en="Android games showcase →" data-ar="صفحة ألعاب أندرويد ←">Android games showcase →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="showcase showcase-psycho" id="psycho">
-      <div class="showcase-media">
-        <img class="feature-art" src="assets/psycho/feature.png" alt="Professor Gizmo Physics Puzzle contraption puzzle feature graphic" loading="lazy">
-        <div class="screens screens-landscape">
-          <img src="assets/psycho/screen1.jpg" alt="Professor Gizmo physics puzzle gameplay" loading="lazy">
-          <img src="assets/psycho/screen2.jpg" alt="Professor Gizmo mechanical contraption gameplay" loading="lazy">
-          <img src="assets/psycho/screen3.jpg" alt="Professor Gizmo puzzle level screenshot" loading="lazy">
-        </div>
-      </div>
-      <div class="showcase-copy">
-        <div class="app-heading">
-          <img class="app-icon" src="assets/psycho/icon.png" alt="Professor Gizmo app icon" loading="lazy">
-          <div>
-            <p class="eyebrow" data-en="PHYSICS · CONTRAPTIONS · CHAIN REACTIONS" data-ar="فيزياء · آلات ميكانيكية · تفاعلات متسلسلة">PHYSICS · CONTRAPTIONS · CHAIN REACTIONS</p>
-            <h3>Professor Gizmo Physics Puzzle</h3>
-          </div>
-        </div>
-        <p class="app-summary" data-en="Build a clever—or delightfully chaotic—machine, press Play and see whether your chain reaction reaches the goal." data-ar="ابنِ آلة ذكية أو فوضوية ممتعة، واضغط تشغيل لترى إن كان التفاعل المتسلسل سيصل إلى الهدف.">Build a clever—or delightfully chaotic—machine, press Play and see whether your chain reaction reaches the goal.</p>
-        <ul class="features">
-          <li data-en="Place and rotate gears, ramps, balls, trampolines, magnets and other mechanical parts." data-ar="ضع القطع الميكانيكية ودوّرها: تروس ومنحدرات وكرات ونوابض ومغناطيس وغيرها.">Place and rotate gears, ramps, balls, trampolines, magnets and other mechanical parts.</li>
-          <li data-en="Solve handcrafted physics puzzles with multiple possible solutions and satisfying chain reactions." data-ar="حل ألغاز فيزياء مصنوعة بعناية ولها حلول متعددة وتفاعلات متسلسلة ممتعة.">Solve handcrafted physics puzzles with multiple possible solutions and satisfying chain reactions.</li>
-          <li data-en="Experiment in a free-build workshop; the core game works offline. English and Arabic interfaces." data-ar="جرّب البناء في مختبر حر؛ تعمل اللعبة الأساسية دون اتصال، بواجهتين عربية وإنجليزية.">Experiment in a free-build workshop; the core game works offline. English and Arabic interfaces.</li>
-        </ul>
-        <div class="badges">
-          <span data-en="FREE TO PLAY" data-ar="مجانية للعب">FREE TO PLAY</span>
-          <span data-en="OPTIONAL IN-APP PURCHASES" data-ar="مشتريات اختيارية">OPTIONAL IN-APP PURCHASES</span>
-          <span data-en="ADS" data-ar="تحتوي إعلانات">ADS</span>
-        </div>
-        <div class="hero-actions">
-          <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.gr8.games.crazymachines&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=psychomechanics"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get Professor Gizmo Physics Puzzle on Google Play" data-alt-en="Get Professor Gizmo Physics Puzzle on Google Play" data-alt-ar="احصل على Professor Gizmo Physics Puzzle من Google Play" width="646" height="250" loading="lazy"></a>
-          <a class="quiet-link" href="android-games/#psycho" data-en="Android games showcase →" data-ar="صفحة ألعاب أندرويد ←">Android games showcase →</a>
-        </div>
-      </div>
-    </article>
-  </section>
-
-  <section id="play-all" class="play-section">
-    <div class="play-header-row">
-      <div class="section-heading" style="margin-bottom:0">
-        <p class="kicker" data-en="GOOGLE PLAY PORTFOLIO · 15 LIVE APPS &amp; GAMES" data-ar="تطبيقاتنا وألعابنا المنشورة على GOOGLE PLAY (15)">GOOGLE PLAY PORTFOLIO · 15 LIVE APPS &amp; GAMES</p>
-        <h2 data-en="All published apps &amp; games on Google Play" data-ar="جميع تطبيقاتنا وألعابنا المنشورة على Google Play">All published apps &amp; games on Google Play</h2>
-        <p data-en="Every app and game currently live on our Google Play Developer page, across productivity tools, card classics, and logic puzzles." data-ar="كل تطبيق ولعبة منشورة حالياً على صفحة المطوّر في Google Play، من تطبيقات الإنتاجية والأدوات إلى ألعاب الورق والألغاز.">Every app and game currently live on our Google Play Developer page, across productivity tools, card classics, and logic puzzles.</p>
-      </div>
-      <a class="button" href="https://play.google.com/store/apps/dev?id=7078150569870376778" target="_blank" rel="noopener" data-en="Open Google Play Developer Store ↗" data-ar="افتح صفحة المطوّر على Google Play ↗">Open Google Play Developer Store ↗</a>
-    </div>
-    <div id="play-filters" class="catalog-toolbar" role="group" aria-label="Filter Google Play apps"></div>
-    <div id="play-directory" class="play-grid" data-asset-prefix=""></div>
-  </section>
-
-  <section class="calculator-section">
+    </article><div class="feature-grid app-tools"><article class="feature-card sealvanta" id="sealvanta"><div class="card-visual card-portraits"><img src="assets/studio-2027/sealvanta-1.png" alt="Sealvanta: Redact PDF &amp; Photo screenshot 1" loading="lazy"><img src="assets/studio-2027/sealvanta-2.png" alt="Sealvanta: Redact PDF &amp; Photo screenshot 2" loading="lazy"><img src="assets/studio-2027/sealvanta-3.png" alt="Sealvanta: Redact PDF &amp; Photo screenshot 3" loading="lazy"></div><div class="card-content"><div class="app-heading"><img class="app-icon" src="assets/studio-2027/sealvanta-0.png" alt="" loading="lazy"><div><p class="eyebrow" data-en="PRIVACY · OFFLINE PDF" data-ar="خصوصية · PDF دون إنترنت">PRIVACY · OFFLINE PDF</p><h3 data-en="Sealvanta: Redact PDF &amp; Photo" data-ar="Sealvanta: إخفاء المعلومات في PDF والصور">Sealvanta: Redact PDF &amp; Photo</h3></div></div><p class="app-summary" data-en="Cover private details in documents and photos, inspect the rebuilt output before sharing, and keep the original file unchanged. All processing stays on your device." data-ar="غطِّ البيانات الخاصة في المستندات والصور، وافحص النسخة الجديدة قبل مشاركتها. يعمل على الجهاز ويحافظ على الملف الأصلي.">Cover private details in documents and photos, inspect the rebuilt output before sharing, and keep the original file unchanged. All processing stays on your device.</p><div class="hero-actions"><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.zanvrek.molvira.sealvanta&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=sealvanta"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get it on Google Play" data-alt-en="Get it on Google Play" data-alt-ar="احصل عليه من Google Play" width="646" height="250" loading="lazy"></a></div></div></article><article class="feature-card kolvellum" id="kolvellum"><div class="card-visual card-portraits"><img src="assets/studio-2027/kolvellum-1.png" alt="Kolvellum: Offline PDF &amp; Scan screenshot 1" loading="lazy"><img src="assets/studio-2027/kolvellum-2.png" alt="Kolvellum: Offline PDF &amp; Scan screenshot 2" loading="lazy"><img src="assets/studio-2027/kolvellum-3.png" alt="Kolvellum: Offline PDF &amp; Scan screenshot 3" loading="lazy"></div><div class="card-content"><div class="app-heading"><img class="app-icon" src="assets/studio-2027/kolvellum-0.png" alt="" loading="lazy"><div><p class="eyebrow" data-en="PRODUCTIVITY · OFFLINE PDF" data-ar="إنتاجية · PDF دون إنترنت">PRODUCTIVITY · OFFLINE PDF</p><h3 data-en="Kolvellum: Offline PDF &amp; Scan" data-ar="Kolvellum: تحرير PDF ومسح المستندات">Kolvellum: Offline PDF &amp; Scan</h3></div></div><p class="app-summary" data-en="Scan paper documents, organize and merge PDFs, compress to a target size, sign, watermark, and encrypt files locally." data-ar="امسح المستندات الورقية ونظّم ملفات PDF وادمجها واضغطها لحجم محدد، وأضف التوقيع والعلامة المائية والتشفير محليًا.">Scan paper documents, organize and merge PDFs, compress to a target size, sign, watermark, and encrypt files locally.</p><div class="hero-actions"><a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.brenvola.kestrium.kolvellum&amp;utm_source=simple-free-apps.github.io&amp;utm_medium=portal&amp;utm_campaign=kolvellum"><img class="play-badge-img" src="assets/badges/google-play-en.png" data-src-en="assets/badges/google-play-en.png" data-src-ar="assets/badges/google-play-ar.png" alt="Get it on Google Play" data-alt-en="Get it on Google Play" data-alt-ar="احصل عليه من Google Play" width="646" height="250" loading="lazy"></a></div></div></article></div></section>
+<section id="play-all" class="play-section"><div class="section-heading"><p class="kicker" data-en="03 / MORE FROM GR8" data-ar="03 / المزيد من Gr8">03 / MORE FROM GR8</p><h2 data-en="Explore our selected releases" data-ar="استكشف إصداراتنا المختارة">Explore our selected releases</h2><p data-en="Find more games and utilities on Google Play. Our catalog is curated and refreshed as projects evolve." data-ar="اكتشف المزيد من الألعاب والأدوات على Google Play. نختار المجموعة ونحدّثها مع تطور المشاريع.">Find more games and utilities on Google Play. Our catalog is curated and refreshed as projects evolve.</p></div><div id="play-filters" class="catalog-toolbar" role="group" aria-label="Filter apps"></div><div id="play-directory" class="play-grid" data-asset-prefix=""></div><div class="hero-actions"><a class="button button-secondary" href="https://play.google.com/store/apps/dev?id=7078150569870376778" data-en="Gr8 on Google Play ↗" data-ar="Gr8 على Google Play ↗">Gr8 on Google Play ↗</a><a class="button button-secondary" href="https://play.google.com/store/apps/dev?id=8824935146732553890" data-en="TotVic Studio ↗" data-ar="TotVic Studio ↗">TotVic Studio ↗</a></div></section>
+<section class="calculator-section">
     <div>
       <p class="kicker" data-en="A QUICK COST COMPARISON" data-ar="مقارنة سريعة للتكلفة">A QUICK COST COMPARISON</p>
       <h2 data-en="Compare your transcription spend" data-ar="قارن إنفاقك على التفريغ">Compare your transcription spend</h2>
@@ -310,29 +194,7 @@
       <small data-en="Compare local prices, free plans, minutes, and features before deciding." data-ar="قارن الأسعار المحلية والخطط المجانية والدقائق والميزات قبل القرار.">Compare local prices, free plans, minutes, and features before deciding.</small>
     </aside>
   </section>
-
-  <section id="catalog" class="catalog-section">
-    <div class="section-heading">
-      <p class="kicker" data-en="KOTLIN · JETPACK COMPOSE · GODOT" data-ar="كوتلن · جيتباك كومبوز · جودوت">KOTLIN · JETPACK COMPOSE · GODOT</p>
-      <h2 data-en="Android game source kits" data-ar="حزم مصدر ألعاب أندرويد">Android game source kits</h2>
-      <p data-en="Explore our game projects, live demos and available source licenses. Current purchase links are shown on each card; some projects are preview-only." data-ar="تصفّح مشاريع الألعاب والتجارب الحية وتراخيص الكود المصدر المتاحة. تظهر روابط الشراء المتاحة في كل بطاقة، وبعض المشاريع للمعاينة فقط.">Explore our game projects, live demos and available source licenses. Current purchase links are shown on each card; some projects are preview-only.</p>
-    </div>
-
-    <div class="starter-callout">
-      <img class="starter-thumb" src="assets/catalog/chromacircuit-play.png" alt="ChromaCircuit Starter free Jetpack Compose puzzle game screenshot" loading="lazy">
-      <div class="starter-body">
-        <p class="eyebrow" data-en="FREE OPEN-SOURCE STARTER · EVALUATE THE STACK" data-ar="قالب مفتوح المصدر مجاني · جرّب البنية البرمجية">FREE OPEN-SOURCE STARTER · EVALUATE THE STACK</p>
-        <h3 data-en="ChromaCircuit Starter (5 Levels · Kotlin &amp; Compose)" data-ar="ChromaCircuit Starter (5 مراحل · Kotlin وCompose)">ChromaCircuit Starter (5 Levels · Kotlin &amp; Compose)</h3>
-        <p data-en="Test our Kotlin + Jetpack Compose architecture free before buying a commercial pack: BFS solver, procedural Canvas visuals, procedural AudioTrack SFX, EN/AR RTL strings, and dual noAds/withAds flavors." data-ar="اختبر معماريتنا بلغة Kotlin وJetpack Compose مجاناً قبل شراء أي حزمة تجارية: حلّال BFS، ورسوم Canvas، وأصوات برمجية عبر AudioTrack، ودعم عربي/إنجليزي RTL، وبنيتا noAds وwithAds.">Test our Kotlin + Jetpack Compose architecture free before buying a commercial pack: BFS solver, procedural Canvas visuals, procedural AudioTrack SFX, EN/AR RTL strings, and dual noAds/withAds flavors.</p>
-        <div class="starter-actions">
-          <a class="button" href="demo/" data-en="Try Interactive Browser Demos ↗" data-ar="جرّب الألعاب في المتصفح ↗">Try Interactive Browser Demos ↗</a>
-          <a class="button button-secondary" href="https://github.com/simple-free-apps/android-compose-puzzle-starter" data-en="View Starter on GitHub ↗" data-ar="تصفح القالب على GitHub ↗">View Starter on GitHub ↗</a>
-          <a class="button button-secondary" href="https://github.com/simple-free-apps/android-compose-puzzle-starter/releases/download/v1.0.0/ChromaCircuitStarter-noAds-debug.apk" data-en="Download Debug APK (v1.0.0)" data-ar="تحميل APK للتجربة (v1.0.0)">Download Debug APK (v1.0.0)</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="oss-grid">
+<section id="catalog"><div class="section-heading"><p class="kicker" data-en="04 / OPEN SOURCE &amp; TOOLS" data-ar="04 / أدوات ومصادر مفتوحة">04 / OPEN SOURCE &amp; TOOLS</p><h2 data-en="Built for curious developers" data-ar="للمطورين ومحبي التجربة">Built for curious developers</h2><p data-en="Explore our free open-source resources and technical guides." data-ar="استكشف مواردنا المجانية المفتوحة المصدر والأدلة التقنية.">Explore our free open-source resources and technical guides.</p></div><div class="oss-grid">
       <article class="oss-card">
         <p class="eyebrow" data-en="MIT OPEN SOURCE · KOTLIN LIBRARY &amp; APP" data-ar="مفتوح المصدر MIT · مكتبة وتطبيق Kotlin">MIT OPEN SOURCE · KOTLIN LIBRARY &amp; APP</p>
         <h3>Compose PCM SFX</h3>
@@ -349,21 +211,8 @@
           <a class="button button-secondary" href="https://github.com/simple-free-apps/godot4-android-3d-starter" data-en="GitHub &amp; APK ↗" data-ar="GitHub وAPK ↗">GitHub &amp; APK ↗</a>
         </div>
       </article>
-    </div>
-
-    <div class="starter-actions" style="margin:0 0 18px">
-      <a class="button" href="source-kits/" data-en="Compare available licenses &amp; demos →" data-ar="قارن التراخيص والتجارب المتاحة ←">Compare available licenses &amp; demos →</a>
-      <a class="button button-secondary" href="https://www.codester.com/items/63983/games-box-kotlin-android-games-bundle?ref=Gr8Man" target="_blank" rel="noopener" data-en="Games Box · Codester ↗" data-ar="Games Box · Codester ↗">Games Box · Codester ↗</a>
-    </div>
-    <div id="catalog-filters" class="catalog-toolbar" role="group" aria-label="Filter source kits"></div>
-    <div id="products" class="catalog-grid"></div>
-    <p class="disclosure">
-      <span data-en="Some Codester links use referral code Gr8Man. A purchase through those links may earn the publisher a commission at no extra cost to you." data-ar="تستخدم روابط Codester رمز الإحالة Gr8Man، وقد يحصل الناشر على عمولة إحالة دون أي تكلفة إضافية على المشتري.">Some Codester links use referral code Gr8Man. A purchase through those links may earn the publisher a commission at no extra cost to you.</span>
-      <a href="https://www.codester.com/info/promote_items" data-en="Codester referral details" data-ar="تفاصيل برنامج الإحالة">Codester referral details</a>
-    </p>
-  </section>
-
-  <section id="practice-exams" class="catalog-section">
+    </div><a class="button button-secondary" href="https://github.com/simple-free-apps/android-compose-puzzle-starter" data-en="Free Kotlin Puzzle Starter ↗" data-ar="قالب ألغاز Kotlin المجاني ↗">Free Kotlin Puzzle Starter ↗</a> <a class="button button-secondary" href="https://github.com/simple-free-apps/offline-speech-to-text-android-guide" data-en="Offline STT guide ↗" data-ar="دليل التفريغ الصوتي دون إنترنت ↗">Offline STT guide ↗</a></section>
+<section id="practice-exams" class="catalog-section">
     <div class="section-heading">
       <p class="kicker" data-en="CERTIFICATION PREP · UDEMY" data-ar="التحضير للشهادات · UDEMY">CERTIFICATION PREP · UDEMY</p>
       <h2 data-en="IT Certification Practice Exams" data-ar="اختبارات تدريبية لشهادات تقنية المعلومات">IT Certification Practice Exams</h2>
@@ -443,25 +292,9 @@
       </article>
     </div>
   </section>
-  <section id="about" class="about">
-    <h2 data-en="Gr8 Apps &amp; Games Studio" data-ar="استوديو Gr8 للتطبيقات والألعاب">Gr8 Apps &amp; Games Studio</h2>
-    <p data-en="We make Android apps and games and publish source projects for developers. Store listings are the source of truth for current features, availability, and regional pricing." data-ar="نطوّر تطبيقات وألعاب أندرويد وننشر مشاريع مصدر للمطورين. صفحات المتاجر هي المرجع للميزات والتوفر والأسعار المحلية.">We make Android apps and games and publish source projects for developers. Store listings are the source of truth for current features, availability, and regional pricing.</p>
-  </section>
-</main>
 
-<footer>
-  <span>© <span id="year"></span> <span data-en="Gr8 Apps &amp; Games Studio" data-ar="استوديو Gr8 للتطبيقات والألعاب">Gr8 Apps &amp; Games Studio</span></span>
-  <div class="footer-links">
-    <a href="android-games/" data-en="Android games" data-ar="ألعاب أندرويد">Android games</a>
-    <a href="source-kits/" data-en="Source Kits Matrix" data-ar="مقارنة الحزم">Source Kits Matrix</a>
-    <a href="https://play.google.com/store/apps/dev?id=7078150569870376778" target="_blank" rel="noopener" data-en="Google Play" data-ar="Google Play">Google Play</a>
-    <a href="https://github.com/simple-free-apps">GitHub</a>
-    <a href="https://github.com/simple-free-apps/offline-speech-to-text-android-guide" data-en="Offline STT Guide" data-ar="دليل التفريغ الصوتي">Offline STT Guide</a>
-    <a href="mailto:Gr8.free.app@gmail.com">Gr8.free.app@gmail.com</a>
-  </div>
-</footer>
-
-<dialog id="lightbox" class="lightbox" aria-label="Screenshot preview">
+<section class="about" id="about"><p class="kicker" data-en="GR8 STUDIO" data-ar="استوديو Gr8">GR8 STUDIO</p><h2 data-en="Games worth playing. Tools worth keeping." data-ar="ألعاب تستحق التجربة وأدوات تستحق الاحتفاظ بها.">Games worth playing. Tools worth keeping.</h2><p data-en="We design and develop Android apps and games, alongside open-source developer resources. Discover our published work on Google Play and GitHub." data-ar="نصمّم ونطوّر تطبيقات وألعاب أندرويد، إلى جانب موارد مفتوحة للمطورين. اكتشف أعمالنا المنشورة على Google Play وGitHub.">We design and develop Android apps and games, alongside open-source developer resources. Discover our published work on Google Play and GitHub.</p></section></main>
+<footer><span>© <span id="year"></span> Gr8 Apps &amp; Games Studio</span><div class="footer-links"><a class="quiet-link" href="android-games/" data-en="Games" data-ar="الألعاب">Games</a><a class="quiet-link" href="https://github.com/simple-free-apps" data-en="GitHub" data-ar="GitHub">GitHub</a><a class="quiet-link" href="source-kits/" data-en="Projects" data-ar="المشاريع">Projects</a><a class="quiet-link" href="mailto:gr8.free.app@gmail.com" data-en="Contact studio" data-ar="تواصل مع الاستوديو">Contact studio</a></div></footer><dialog id="lightbox" class="lightbox" aria-label="Screenshot preview">
   <div class="lightbox-bar">
     <p id="lightbox-caption" class="lightbox-caption"></p>
     <div class="lightbox-controls">
@@ -472,5 +305,4 @@
   </div>
   <img id="lightbox-img" class="lightbox-img" src="" alt="">
 </dialog>
-</body>
-</html>
+</body></html>
