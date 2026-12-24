@@ -18,6 +18,21 @@ const catalogFilters = [{ id: 'all', en: 'Games', ar: 'الألعاب' }];
 
 const playStoreApps = [
   {
+      "slug": "dusk",
+      "group": "game",
+      "featuredOnGamesPage": true,
+      "name": "2D Platformer: Sword Fighting",
+      "ar": "شفرات الظل: قتال بالسيف",
+      "catEn": "Action · Platformer",
+      "catAr": "أكشن · منصات",
+      "desc": "Fight through 100 stages and 15 formidable bosses in Dusk Circuit. Choose from four fighters, link sword combos with aerial attacks, and take on cargo escort and core recovery missions.",
+      "descAr": "خُض 100 مرحلة وواجه 15 زعيمًا في شفرات الظل. اختر من أربعة مقاتلين، وادمج ضربات السيف مع الهجمات الجوية، وأكمل مهام مرافقة العربات واستعادة النواة.",
+      "priceEn": "Contains ads",
+      "priceAr": "تحتوي إعلانات",
+      "icon": "assets/studio-2027/dusk-icon.png",
+      "pkg": "com.skytrail.cloudpaws"
+  },
+  {
     slug: 'inkear',
     group: 'app',
     featuredOnGamesPage: false,
@@ -479,6 +494,10 @@ function setLanguage(lang) {
 
   document.querySelectorAll('[data-en]').forEach((el) => {
     el.textContent = ar ? el.dataset.ar : el.dataset.en;
+  });
+
+  document.querySelectorAll('a[data-href-en]').forEach((link) => {
+    link.href = ar ? link.dataset.hrefAr : link.dataset.hrefEn;
   });
 
   document.querySelectorAll('img[data-src-en]').forEach((img) => {
