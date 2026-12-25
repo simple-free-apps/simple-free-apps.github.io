@@ -169,12 +169,12 @@
       instAr: 'انقر على قارورة لالتقاط اللون العلوي ثم انقر على قارورة مطابقة أو فارغة.',
       eyebrowEn: 'ANDROID PUZZLE',
       eyebrowAr: 'لعبة ألغاز أندرويد',
-      ctaTitleEn: 'Liquid Sort Puzzle',
-      ctaTitleAr: 'لعبة فرز السوائل',
-      ctaDescEn: 'Multi-chapter Kotlin + Jetpack Compose puzzle game with locked flasks, hint solver, EN/AR UI, and dual withAds/noAds build flavors.',
-      ctaDescAr: 'لعبة ألغاز متعددة الفصول بـ Kotlin وJetpack Compose مع قوارير مقفلة وحلّال تلميحات ودعم عربي/إنجليزي وبنيتي withAds وnoAds.',
-      bulletsEn: ['Procedural chapters & locked flasks', 'Certified BFS hint solver', 'Dual noAds & withAds flavors'],
-      bulletsAr: ['فصول متدرجة وقوارير مقفلة', 'حلّال تلميحات موثوق', 'بنيتا noAds وwithAds بدون تعارض'],
+      ctaTitleEn: 'Liquid Sort: Water Color Sort',
+      ctaTitleAr: 'فرز الألوان: ترتيب السوائل',
+      ctaDescEn: 'Enjoy the full Android game with 300 levels, crystal bottles, and a perfume cabinet to fill as you complete chapters.',
+      ctaDescAr: 'استمتع باللعبة الكاملة لأندرويد مع 300 مرحلة وقوارير كريستال وخزانة عطور تملؤها مع إكمال الفصول.',
+      bulletsEn: ['300 levels, hidden layers and locked bottles', 'Discover perfumes as you complete chapters', 'Daily mix, smart hints and offline play'],
+      bulletsAr: ['300 مرحلة بطبقات مخفية وقوارير مقفلة', 'اكتشف العطور مع إكمال الفصول', 'مزيج يومي وتلميحات ذكية ولعب دون إنترنت'],
       codesterEyebrowEn: 'NATIVE KOTLIN ANDROID PUZZLE',
       codesterEyebrowAr: 'لعبة ألغاز أصلية بـ Kotlin لأندرويد',
       codesterTitleEn: 'Liquid Sort Puzzle',
@@ -184,6 +184,9 @@
       codesterBulletsEn: ['Procedural chapters & locked flasks', 'Certified BFS hint solver', 'Bilingual EN/AR RTL interface & procedural audio'],
       codesterBulletsAr: ['فصول متدرجة وقوارير مقفلة', 'حلّال تلميحات BFS موثوق', 'واجهة ثنائية اللغة عربي/إنجليزي وأصوات مدمجة'],
       links: [
+        { labelEn: 'Get the full Android game', labelAr: 'حمّل اللعبة الكاملة على أندرويد', url: 'https://play.google.com/store/apps/details?id=com.gr8.games.liquidsortpuzzle&utm_source=simple-free-apps.github.io&utm_medium=demo&utm_campaign=liquidsort_demo', primary: true },
+      ],
+      codesterLinks: [
         { labelEn: 'Play Store Demo', labelAr: 'تجربة Google Play', url: 'https://play.google.com/store/apps/details?id=com.gr8.games.liquidsortpuzzle', primary: false },
       ],
     },
@@ -414,7 +417,7 @@
     }));
 
     const linksList = isCodesterDemo
-      ? m.links.filter((lk) => lk.url.startsWith('https://play.google.com/'))
+      ? (m.codesterLinks || m.links).filter((lk) => lk.url.startsWith('https://play.google.com/'))
       : m.links;
     const linksEl = document.getElementById('demo-cta-links');
     linksEl.classList.toggle('hidden', linksList.length === 0);
