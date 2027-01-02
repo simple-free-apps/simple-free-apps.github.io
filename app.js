@@ -1,15 +1,16 @@
 const products = [
   {
-    name: 'Liquid Sort Puzzle',
-    ar: 'لغز فرز السوائل',
+    name: 'Liquid Sort: Online & Offline',
+    ar: 'فرز الألوان أونلاين وبدون نت',
     stackKey: 'kotlin',
     level: 'Procedural chapters',
     levelAr: 'فصول إجرائية',
     tech: 'Kotlin · Jetpack Compose',
-    desc: 'Water-sort puzzles with hidden layers, keyed flasks, chapter trials and a certified hint solver. Offline play.',
-    descAr: 'ألغاز فرز الماء بطبقات مخفية وقوارير مقفلة وتحديات فصول وحلّال تلميحات موثوق. لعب دون اتصال.',
+    desc: 'Race a rival online using the same bottles in three stages, or sort colors offline to collect 20 perfumes and discover endless new blends. Hidden layers, locked bottles and daily challenges keep puzzles fresh.',
+    descAr: 'سابق خصمك أونلاين بالقوارير نفسها عبر ثلاث مراحل، أو رتّب الألوان بدون نت واجمع 20 عطرًا ثم اكتشف خلطات بلا نهاية. طبقات مخفية وقوارير مقفلة وتحديات يومية.',
     img: 'assets/catalog/liquidsort-hero.jpg',
-    video: 'https://www.youtube.com/watch?v=X3z5HdDfmYY',
+    video: 'https://www.youtube.com/watch?v=Ast1zA9w7RQ',
+    videoAr: 'https://www.youtube.com/watch?v=AalFGLIQpns',
     play: 'https://play.google.com/store/apps/details?id=com.gr8.games.liquidsortpuzzle'
   }
 ];
@@ -156,12 +157,12 @@ const playStoreApps = [
     slug: 'basra',
     group: 'game',
     featuredOnGamesPage: false,
-    name: 'Basra Card Game: Offline AI',
-    ar: 'باصره',
+    name: 'Basra: Online & Offline AI',
+    ar: 'باصرة كوتشينة أونلاين وبدون نت',
     catEn: 'Card Game',
     catAr: 'لعبة ورق',
-    desc: 'Play classic Basra against a smart AI! Smart offline duels, 3D felt tables & luxury decks.',
-    descAr: 'العب باصره أوفلاين ضد أذكى ذكاء اصطناعي بأجواء كازينو فاخرة وطاولات 3D مذهلة!',
+    desc: 'Play Basra online or offline against eight voiced AI opponents. Choose Egyptian or Palestinian rules, compete in daily and weekly events, or play the Basra Cup and friend challenges. An AI opponent may fill in online.',
+    descAr: 'العب الباصرة أونلاين أو بدون نت ضد ثمانية خصوم ناطقين بالذكاء الاصطناعي. اختر القواعد المصرية أو الفلسطينية، ونافس في فعاليات يومية وأسبوعية أو كأس الباصرة وتحديات الأصدقاء. قد يلعب الكمبيوتر ضدك أونلاين.',
     priceEn: 'Free',
     priceAr: 'مجاني',
     icon: 'assets/play/basra.png',
@@ -171,12 +172,12 @@ const playStoreApps = [
     slug: 'sudoku',
     group: 'game',
     featuredOnGamesPage: true,
-    name: "Killer Sudoku & Classic Sudoku",
-    ar: "كيلر سودوكو وكلاسيك بدون نت",
+    name: "Killer Sudoku Online & Offline",
+    ar: "سودوكو وكيلر أونلاين وبدون نت",
     catEn: 'Number Puzzle',
     catAr: 'ألغاز أرقام',
-    desc: "Learn the logic behind every move with an in-game teacher. Play Classic, Killer and Mini Sudoku offline, solve 240 constellation puzzles and try a new daily challenge.",
-    descAr: "تعلم منطق كل خطوة مع معلّم داخل اللعبة. العب سودوكو كلاسيك وكيلر وميني دون إنترنت، وحلّ 240 لغزًا ضمن 20 كوكبة وتحديًا يوميًا جديدًا.",
+    desc: "Race an online rival on the same Classic or Killer Sudoku puzzle, or practice Classic, Killer and Mini offline with a step-by-step teacher. Solve 240 puzzles across 20 constellations.",
+    descAr: "سابق خصمك أونلاين باللغز نفسه في كلاسيك أو كيلر سودوكو، أو تدرّب بدون نت في كلاسيك وكيلر وميني مع معلّم يشرح خطوة بخطوة. حلّ 240 لغزًا عبر 20 كوكبة.",
     priceEn: 'Free',
     priceAr: 'مجاني',
     icon: "assets/studio-2027/sudoku-20261224-icon.png",
@@ -186,12 +187,12 @@ const playStoreApps = [
     slug: 'liquidsort',
     group: 'game',
     featuredOnGamesPage: true,
-    name: "Liquid Sort: Water Color Sort",
-    ar: "فرز الألوان: ترتيب السوائل",
+    name: "Liquid Sort: Online & Offline",
+    ar: "فرز الألوان أونلاين وبدون نت",
     catEn: 'Puzzle',
     catAr: 'ألغاز',
-    desc: "Sort living liquids in crystal bottles across 300 new levels. Discover hidden layers, locks and a two-color mixer, and unlock a new perfume for your cabinet in every chapter.",
-    descAr: "رتّب السوائل في قوارير كريستال عبر 300 مرحلة جديدة. اكتشف الطبقات المخفية والأقفال وخلاط اللونين، واصنع عطرًا جديدًا لخزانتك في كل فصل.",
+    desc: "Race a rival online using the same bottles in three stages, or sort colors offline to collect 20 perfumes and discover endless new blends. Hidden layers, locked bottles and daily challenges keep puzzles fresh.",
+    descAr: "سابق خصمك أونلاين بالقوارير نفسها عبر ثلاث مراحل، أو رتّب الألوان بدون نت واجمع 20 عطرًا ثم اكتشف خلطات بلا نهاية. طبقات مخفية وقوارير مقفلة وتحديات يومية.",
     priceEn: 'Free',
     priceAr: 'مجاني',
     icon: "assets/studio-2027/liquidsort-20261224-icon.png",
@@ -288,7 +289,7 @@ function renderProducts() {
     links.className = 'product-links';
     if (p.video) {
       const v = document.createElement('a');
-      v.href = p.video;
+      v.href = ar && p.videoAr ? p.videoAr : p.video;
       v.target = '_blank';
       v.rel = 'noopener';
       v.dataset.en = 'Demo Video ↗';
