@@ -97,15 +97,15 @@ const playStoreApps = [
     slug: 'chess',
     group: 'game',
     featuredOnGamesPage: true,
-    name: 'Chess Offline: Puzzles & Coach',
-    ar: 'تحليل شطرنج وألغاز بدون نت',
+    name: 'Chess With Noura',
+    ar: 'شطرنج مع نورا',
     catEn: 'Board · Chess AI',
     catAr: 'شطرنج · ذكاء اصطناعي',
     desc: 'Train offline, play online, and review your games with voice coach Noura.',
     descAr: 'تدرّب دون إنترنت والعب أونلاين وراجع مبارياتك مع مدرّبتك الصوتية نورا.',
     priceEn: 'Free',
     priceAr: 'مجاني',
-    icon: 'assets/chess/icon_512.png',
+    icon: 'assets/studio-2027/noura-20270102-icon.webp',
     pkg: 'com.gr8.games.chess.chesswithai'
   },
   {
